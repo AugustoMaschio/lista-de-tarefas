@@ -1,0 +1,73 @@
+body {
+    font-family: 'Courier New', monospace;
+    color: #fff;
+    text-align: center;
+    padding: 40px;
+}
+
+.container {
+    background-color: rgba(139, 0, 0, 1);
+    border: 2px solid #fff;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 0 15px #000;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px #000;
+}
+
+form {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+}
+
+button {
+    margin-left: 10px;
+    padding: 8px 16px;
+    background-color: #FFD700;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a88c2e;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: #fff;
+    color: #000;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+li:hover {
+    background-color: #f0e68c;
+}
+
+li.concluida {
+    text-decoration: line-through;
+    background-color: #d3d3d3;
+}
